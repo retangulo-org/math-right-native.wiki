@@ -1,0 +1,1 @@
+O Math Right consiste em resolve o cálculo gerado aleatoriamente. Ao resolver o cálculo corretamente, o jogador ira ganhar 1 ponto, ao errar ira perder 1 ponto. Ao gerar outro cálculo, também ira perder 1 ponto.
